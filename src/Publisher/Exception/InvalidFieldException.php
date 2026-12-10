@@ -55,7 +55,7 @@ class InvalidFieldException extends UserException {
 	 * @param string|null $domain
 	 * @param array|object|scalar $typeArgs
 	 */
-	public function __construct(string $key, string $field, ?string $value, ?string $type = null, string $domain = null, mixed $typeArgs = []) {
+	public function __construct(string $key, string $field, ?string $value, ?string $type = null, ?string $domain = null, mixed $typeArgs = []) {
 		parent::__construct($field . '_' . $key, $domain);
 		$this->key = $key;
 		$this->field = $field;
