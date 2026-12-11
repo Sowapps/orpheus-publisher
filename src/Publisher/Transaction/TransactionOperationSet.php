@@ -18,6 +18,7 @@ use Traversable;
  *
  * @author Florent Hazard <contact@sowapps.com>
  *
+ * @package orpheus-publisher
  */
 class TransactionOperationSet implements IteratorAggregate {
 	

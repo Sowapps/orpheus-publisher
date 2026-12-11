@@ -9,6 +9,7 @@ namespace Orpheus\Publisher\Fixture;
  * The FixtureRepository class
  * 
  * This interface is used to register fixtures.
+ * @package orpheus-publisher
  */
 class FixtureRepository {
 	

@@ -9,6 +9,7 @@ use Orpheus\EntityDescriptor\Entity\PermanentEntity;
 use Orpheus\Publisher\Validation\Validation;
 use Orpheus\SqlAdapter\AbstractSqlAdapter;
 
+/** @package orpheus-publisher */
 abstract class TransactionOperation {
 	
 	/**

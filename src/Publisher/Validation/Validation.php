@@ -7,6 +7,7 @@ namespace Orpheus\Publisher\Validation;
 
 use Orpheus\Exception\UserException;
 
+/** @package orpheus-publisher */
 class Validation {
 	
 	/** @var ValidationError[] */

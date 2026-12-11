@@ -5,6 +5,7 @@
 
 namespace Orpheus\Publisher\Validation;
 
+/** @package orpheus-publisher */
 class ValidationError {
 	private string $message;
 	private array $extra;

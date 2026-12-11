@@ -11,6 +11,7 @@ use RuntimeException;
  * The field not found exception class
  *
  * This exception is thrown when a field is not found in a set.
+ * @package orpheus-publisher
  */
 class FieldNotFoundException extends RuntimeException {
 	

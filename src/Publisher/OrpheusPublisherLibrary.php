@@ -10,6 +10,7 @@ use Orpheus\Config\IniConfig;
 use Orpheus\Core\AbstractOrpheusLibrary;
 use Orpheus\EntityDescriptor\User\AbstractUser;
 
+/** @package orpheus-publisher */
 class OrpheusPublisherLibrary extends AbstractOrpheusLibrary {
 	
 	public function configure(): void {

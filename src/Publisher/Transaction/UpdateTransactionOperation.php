@@ -14,6 +14,7 @@ use Orpheus\Publisher\Validation\Validation;
  * Transaction operation to update objects in DBMS
  *
  * @author Florent Hazard <contact@sowapps.com>
+ * @package orpheus-publisher
  */
 class UpdateTransactionOperation extends TransactionOperation {
 	

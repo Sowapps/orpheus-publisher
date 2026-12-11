@@ -14,6 +14,7 @@ use Orpheus\Publisher\Validation\Validation;
  * Transaction operation to delete objects from DBMS
  *
  * @author Florent Hazard <contact@sowapps.com>
+ * @package orpheus-publisher
  */
 class DeleteTransactionOperation extends TransactionOperation {
 	

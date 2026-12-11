@@ -15,6 +15,7 @@ use Orpheus\Publisher\Validation\Validation;
  * Transaction operation to create objects into DBMS
  *
  * @author Florent Hazard <contact@sowapps.com>
+ * @package orpheus-publisher
  */
 class CreateTransactionOperation extends TransactionOperation {
 	

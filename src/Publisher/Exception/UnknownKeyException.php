@@ -11,7 +11,8 @@ use Exception;
  * The unknown key exception class
  * 
  * This exception is thrown when a required key is not found
-*/
+ * @package orpheus-publisher
+ */
 class UnknownKeyException extends Exception {
 	
 	/**
